@@ -1,0 +1,239 @@
+:root {
+    --acid-lime: #ccff00;
+    --acid-pink: #ff00aa;
+    --acid-cyan: #00ffe1;
+    --acid-purple: #b026ff;
+    --acid-yellow: #fff200;
+    --acid-orange: #ff5e00;
+    --acid-blue: #00b3ff;
+    --ink: #1a0033;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 15px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--acid-lime);
+    color: var(--ink);
+    min-height: 100vh;
+}
+
+.todo-card {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 28px;
+    background: var(--acid-yellow);
+    border: 5px solid var(--ink);
+    border-radius: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 0;
+    font-size: 34px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--acid-pink);
+    -webkit-text-stroke: 2px var(--ink);
+    margin-bottom: 18px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--acid-purple);
+    margin-bottom: 12px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 12px 14px;
+    font-size: 16px;
+    color: var(--ink);
+    background: #fff;
+    border: 4px solid var(--acid-cyan);
+    border-radius: 0;
+    outline: none;
+}
+
+.input-group input::placeholder {
+    color: #999;
+}
+
+.input-group input:focus {
+    border-color: var(--acid-pink);
+    background: var(--acid-cyan);
+}
+
+button {
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 4px solid var(--ink);
+    border-radius: 0;
+    padding: 9px 16px;
+    transition: transform 0.1s;
+}
+
+button:active {
+    transform: translate(2px, 2px);
+}
+
+#addBtn {
+    background: var(--acid-pink);
+    color: #fff;
+}
+
+#addBtn:hover {
+    background: var(--acid-purple);
+}
+
+.task {
+    background: #fff;
+    border: 4px solid var(--ink);
+    border-left: 12px solid var(--acid-cyan);
+    border-radius: 0;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.content input[type="checkbox"] {
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    border: 4px solid var(--ink);
+    border-radius: 0;
+    background: #fff;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.content input[type="checkbox"]:checked {
+    background: var(--acid-pink);
+}
+
+.content input[type="checkbox"]:checked::after {
+    content: "✔";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.content p {
+    flex: 1;
+    margin: 0;
+    word-break: break-word;
+    color: var(--ink);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.done {
+    text-decoration: line-through;
+    color: #7a7a7a;
+    background: var(--acid-cyan);
+}
+
+.buttons {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.delete-btn {
+    background: var(--acid-orange);
+    color: var(--ink);
+}
+
+.delete-btn:hover {
+    background: var(--acid-yellow);
+}
+
+.edit-btn {
+    background: var(--acid-cyan);
+    color: var(--ink);
+}
+
+.edit-btn:hover {
+    background: var(--acid-lime);
+}
+
+.edit {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.edit input {
+    flex: 1;
+    min-width: 0;
+    padding: 9px 12px;
+    font-size: 15px;
+    color: var(--ink);
+    background: #fff;
+    border: 4px solid var(--acid-pink);
+    border-radius: 0;
+    outline: none;
+}
+
+.save-btn {
+    background: var(--acid-purple);
+    color: #fff;
+}
+
+.save-btn:hover {
+    background: var(--acid-pink);
+}
+
+.cancel-btn {
+    background: var(--acid-yellow);
+    color: var(--ink);
+}
+
+.cancel-btn:hover {
+    background: var(--acid-orange);
+}
+
+.counters {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 4px dashed var(--ink);
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 1px;
+}
+
+.counters span {
+    color: var(--acid-pink);
+    background: var(--ink);
+    padding: 2px 8px;
+    display: inline-block;
+}
